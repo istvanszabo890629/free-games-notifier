@@ -35,7 +35,7 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **02 Dec 2026, 03:26 PM IST**  
+Last updated: **03 Dec 2026, 07:48 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
@@ -46,7 +46,7 @@ Source: Epic fallback from saved state, Steam live data
 - **Strange Antiquities** - starts `03 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/strange-antiquities-e37660))
 
 ### Steam
-- No Steam freebies found.
+- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1))
 <!-- README_AUTO_SECTION:END -->
 
 ---
