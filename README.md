@@ -35,7 +35,7 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **12 Dec 2026, 02:32 PM IST**  
+Last updated: **13 Dec 2026, 09:11 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
@@ -46,10 +46,10 @@ Source: Epic fallback from saved state, Steam live data
 
 ### Steam
 - **Dying Light - Hellraid** - Free to Keep ([Open](https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3))
-- **Dying Light: The Beast - Action Hero Essentials** - Free to Keep ([Open](https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials/?snr=1_7_7_2300_150_1))
+- **Dying Light: The Beast - Action Hero Essentials** - Free to Keep ([Open](https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials/?snr=1_7_7_2300_150_2))
 - **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4))
 - **Palworld** - Free Weekend ([Open](https://store.steampowered.com/app/1623730))
-- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1))
 <!-- README_AUTO_SECTION:END -->
 
 ---
