@@ -35,7 +35,7 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **23 Dec 2026, 04:10 AM IST**  
+Last updated: **23 Dec 2026, 09:50 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
